@@ -1,0 +1,2 @@
+d76491ed66b55887465b9eab2e41257fd05b7c0482e1bbe0e0a6ba7c040a1655  VFPlayer-Setup-1.6.3.exe
+b99e46c5db0833956ba83382c97d60375be1de2360fbba24d77c7a7e5fc1eba7  VFPlayer-setup.exe
