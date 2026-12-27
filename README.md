@@ -8,7 +8,7 @@ Official binary release notes, SHA-256 checksums, and Windows Package Manager (`
 
 | Build | Version | Size | Download URL | SHA-256 |
 |---|---|---|---|---|
-| **Full offline installer (recommended for Store / WinGet / air-gapped PCs)** | `1.6.3` | 252,163,232 bytes | https://tracewind.world/vfplayer/releases/VFPlayer-Setup-1.6.3.exe | `d76491ed66b55887465b9eab2e41257fd05b7c0482e1bbe0e0a6ba7c040a1655` |
+| **Full offline installer (recommended for Store / WinGet / air-gapped PCs)** | `1.6.5` | 249,782,448 bytes | https://tracewind.world/vfplayer/releases/VFPlayer-Setup-1.6.5.exe | `44b9db4089355196c0ee242e464e6c814ef01198223dc2d0818902b5a44d1c2c` |
 | **Latest full offline installer (rolling URL)** | latest | ~240 MB | https://tracewind.world/vfplayer/VFPlayer-Setup.exe | see `latest.json` |
 | **Signed bootstrapper (fixed hash)** | dynamic | 118,112 bytes | https://tracewind.world/downloads/VFPlayer-setup.exe | `b99e46c5db0833956ba83382c97d60375be1de2360fbba24d77c7a7e5fc1eba7` |
 
@@ -17,13 +17,13 @@ All Windows binaries are Authenticode-signed with a Certum OV certificate (`AC36
 Verify locally in PowerShell:
 
 ```powershell
-Get-FileHash .\VFPlayer-Setup-1.6.3.exe -Algorithm SHA256
+Get-FileHash .\VFPlayer-Setup-1.6.5.exe -Algorithm SHA256
 ```
 
 ## Silent Installation (Inno Setup 6)
 
 ```cmd
-VFPlayer-Setup-1.6.3.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-
+VFPlayer-Setup-1.6.5.exe /VERYSILENT /SUPPRESSMSGBOXES /NORESTART /SP-
 ```
 
 Silent uninstall:
