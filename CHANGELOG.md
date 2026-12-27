@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.6.5 (2026-12-27)
+
+- Runtime hardening: statically linked C/C++ runtime in the player and compatibility engine, removing redundant VC++ DLLs from the install root for a smaller installer and reduced DLL hijacking surface.
+- Full-package Ed25519 integrity & encrypted model vault: expanded signed manifest covering all executables, critical runtime DLLs, ffmpeg binaries, and sealed AI model assets decrypted strictly in memory with secure zeroization.
+- Stronger licensing & trial protection: upgraded asymmetric licensing and challenge-response trial verification. Licensing policy remains unchanged: playback free forever offline, 7-day automatic full-feature free trial, paid thereafter ($19.90/mo or $199 99-year offline).
+- Streamlined 100% offline Smart Enhance: removed the optional external VLM advisor UI, prompts, and endpoint settings while keeping the built-in zero-VRAM 14-defect physics quality engine and 4 open-source GPU restoration models.
+
 ## v1.6.3 (2026-12-25)
 
 - Unified bilingual (English / Chinese) Windows 10/11 x64 release with bundled VC++ runtime and automatic OpenGL fallback.
