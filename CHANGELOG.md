@@ -1,5 +1,12 @@
 # Changelog
 
+## v1.6.6 (2026-12-30)
+
+- 9 UI languages worldwide: added Traditional Chinese, Japanese, Korean, French, German, Russian, and Arabic alongside Simplified Chinese and English, with automatic system language detection and instant switching in Settings.
+- Expanded CCTV & dashcam format compatibility: added native support for ZMP5 .avi, RaySharp .rsfm, Samsung/Hanwha .sec, improved damaged/index-missing MP4 recovery, and automatic playback recovery for unknown headerless MPEG-4 recordings.
+- One-click Format Compatibility Patches: added 'Check Format Patches' in the Help menu and unsupported-file card so you can pull newly added CCTV format profiles instantly without reinstalling or restarting the player.
+- Stability & playback improvements: improved format detection accuracy and overall playback reliability. Local playback remains free forever offline, with a 7-day full-feature free trial.
+
 ## v1.6.5 (2026-12-27)
 
 - Runtime hardening: statically linked C/C++ runtime in the player and compatibility engine, removing redundant VC++ DLLs from the install root for a smaller installer and reduced DLL hijacking surface.
